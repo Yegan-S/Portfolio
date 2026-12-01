@@ -90,6 +90,7 @@ img {
 }
 .navbar-nav{
        color: var(--advanced-color);
+       margin-left: auto;
 }
 .nav-link{
        color: var(--advanced-color);
