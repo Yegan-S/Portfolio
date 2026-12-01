@@ -129,8 +129,11 @@ img {
 
 
 .homepage-container {
-        margin: 2rem 2rem 3rem;
-        padding: 2.5rem;
+        margin: 2rem auto 3rem;
+        padding: 2rem;
+        max-width: 1400px;
+        align-items: center;
+        gap: 2rem;
 }
 
 .homepage-container img {
@@ -138,24 +141,30 @@ img {
 }
 .homepage-content{
         margin: auto 1rem;
-        padding: 2rem;
-        max-width: 550px;
+        padding: 1.5rem;
+        max-width: 600px;
 }
 .homepage-content h1{
-        font-size: 44px;
-        line-height: 50px;
+        font-size: clamp(2rem, 5vw, 3rem);
+        line-height: 1.2;
         padding: 5px;
+        margin-bottom: 0.75rem !important;
 }
 .homepage-content h2{
-        font-size:20px ;
+        font-size: clamp(1.1rem, 2.5vw, 1.4rem) ;
+        font-weight: 600 ;
         padding: 5px;
         color: var(--primary-color);
+        letter-spacing: 0.5px;
+        margin-bottom: 0.75rem !important;
+
         
 }
 .homepage-content p{
-        font-size: 18px;
-        line-height: 1.5;
+        font-size: 1rem;
+        line-height: 1.8;
         padding: 5px;
+        max-width: 600px;
 }
 
 .about-container{
@@ -436,9 +445,13 @@ footer .social-icon:hover{
 @media (min-width:992px){
        
         .my-photo  img{
+         width: 100%;
          max-width: 400px;
-         margin-top: 5rem;
-         border-radius: 2%;
+         height: auto;
+         margin-top: 2rem;
+         border-radius: 16px;
+         object-fit: cover;
+         box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
                 }
 
 }
@@ -456,9 +469,16 @@ footer .social-icon:hover{
         margin-top: 5px;
 }
 .my-photo {
-        max-width: 300px;
+        width: 100%;
+        max-width: 350px;
         padding: 10px;
         margin: 0 auto;
+}
+my-photo img {
+        width:100%;
+        height: auto;
+        border-radius: 16px;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
 }
 .skill{
 padding: 0 15px;
