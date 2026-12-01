@@ -1,55 +1,84 @@
-:root{
-        --main-bg:#222831;
-        --secondary-color:#393e46;
-        --high-color:#a2c11c;
-        --primary-color:#dbd8e3;
-        --advanced-color:#9e7e44;
-        --low-color:#2c2c2a;
+/* =========================
+   1. CSS VARIABLES
+========================= */
+
+:root {
+        --main-bg: #222831;
+        --secondary-color: #393e46;
+        --high-color: #a2c11c;
+        --primary-color: #dbd8e3;
+        --advanced-color: #9e7e44;
+        --low-color: #2c2c2a;
 }
 
-body{
-        background:var(--main-bg);
+/* =========================
+   2. GLOBAL RESET
+========================= */
+
+*,
+*::before,
+*::after {
+        box-sizing: border-box;
 }
 
-h1{
+html {
+        scroll-behavior: smooth;
+}
+
+body {
+        margin: 0;
+        min-height: 100vh;
+        background-color: var(--main-bg);
+        font-family: 'Poppins', sans-serif;
+        line-height: 1.6;
+}
+
+/* =========================
+   3. TYPOGRAPHY
+========================= */
+
+h1 {
         color: var(--advanced-color);
+        font-family: 'Playfair Display', serif;
+        font-weight: 700;
         text-transform: capitalize;
-        font-family: 'Playfair Display',
-            serif;
-        font-weight: bold;
-        padding-top: 20px;
-        font-size:50px ;
-        line-height: 80px;
-}
-h2{
-        color: var(--low-color);
-        padding-top: 10px;
-        margin-top: 10px;
-        font-size:24px ;
-        text-transform: capitalize;
-}
-h3{
-        color: var(--secondary-color);
-        font-size: 20px;
-        padding-top: 10px;
-        padding-bottom: 20px;
-       
-}
-p{
-        font-family: 'Poppins',
-        sans-serif;
-        font-weight: normal;
-        color: var(--high-color);
-        margin-top: 30px;
-        line-height: 1.5;   
-        padding: 20px;
-        font-size: 18px;
-        text-align: center;
-                
+        font-size: clamp(2rem, 5vw, 3.125rem);
+        line-height: 1.2;
+        margin-bottom: 1rem;
 }
 
-.personal-img{
-        max-width: 50px;
+h2 {
+        color: var(--low-color);
+        font-size: clamp(1.25rem, 3vw, 1.5rem);
+        text-transform: capitalize;
+        margin-bottom: 1rem;
+}
+
+h3 {
+        color: var(--secondary-color);
+        font-size: 1.25rem;
+        padding-top: 0.625rem;
+        padding-bottom: 1.25rem;
+}
+
+p {
+        font-weight: 400;
+        color: var(--high-color);
+        line-height: 1.6;
+        margin-bottom: 1rem;
+}
+
+/* =========================
+   4. IMAGES
+========================= */
+
+img {
+        max-width: 100%;
+        height: auto;
+}
+
+.personal-img {
+        width: 50px;
         border-radius: 50%;
 }
 .navbar{
